@@ -1,0 +1,354 @@
+[
+  {
+    "rank": 6,
+    "fn": "MiniMaxH3Attention.forward",
+    "input": "torch.bfloat16",
+    "shape": [
+      4808,
+      5376
+    ],
+    "weight": "torch.int8",
+    "name": "blocks.0.attn.qkv_proj",
+    "method": "NPUInt8OnlineLinearMethod"
+  },
+  {
+    "rank": 6,
+    "fn": "NPUInt8LinearMethod.apply",
+    "input": "torch.bfloat16",
+    "shape": [
+      4808,
+      5376
+    ],
+    "weight": "torch.int8",
+    "name": "blocks.0.attn.qkv_proj",
+    "method": "NPUInt8OnlineLinearMethod"
+  },
+  {
+    "rank": 7,
+    "fn": "MiniMaxH3Attention.forward",
+    "input": "torch.bfloat16",
+    "shape": [
+      4808,
+      5376
+    ],
+    "weight": "torch.int8",
+    "name": "blocks.0.attn.qkv_proj",
+    "method": "NPUInt8OnlineLinearMethod"
+  },
+  {
+    "rank": 7,
+    "fn": "NPUInt8LinearMethod.apply",
+    "input": "torch.bfloat16",
+    "shape": [
+      4808,
+      5376
+    ],
+    "weight": "torch.int8",
+    "name": "blocks.0.attn.qkv_proj",
+    "method": "NPUInt8OnlineLinearMethod"
+  },
+  {
+    "rank": 1,
+    "fn": "MiniMaxH3Attention.forward",
+    "input": "torch.bfloat16",
+    "shape": [
+      4808,
+      5376
+    ],
+    "weight": "torch.int8",
+    "name": "blocks.0.attn.qkv_proj",
+    "method": "NPUInt8OnlineLinearMethod"
+  },
+  {
+    "rank": 0,
+    "fn": "MiniMaxH3Attention.forward",
+    "input": "torch.bfloat16",
+    "shape": [
+      4808,
+      5376
+    ],
+    "weight": "torch.int8",
+    "name": "blocks.0.attn.qkv_proj",
+    "method": "NPUInt8OnlineLinearMethod"
+  },
+  {
+    "rank": 1,
+    "fn": "NPUInt8LinearMethod.apply",
+    "input": "torch.bfloat16",
+    "shape": [
+      4808,
+      5376
+    ],
+    "weight": "torch.int8",
+    "name": "blocks.0.attn.qkv_proj",
+    "method": "NPUInt8OnlineLinearMethod"
+  },
+  {
+    "rank": 0,
+    "fn": "NPUInt8LinearMethod.apply",
+    "input": "torch.bfloat16",
+    "shape": [
+      4808,
+      5376
+    ],
+    "weight": "torch.int8",
+    "name": "blocks.0.attn.qkv_proj",
+    "method": "NPUInt8OnlineLinearMethod"
+  },
+  {
+    "rank": 4,
+    "fn": "MiniMaxH3Attention.forward",
+    "input": "torch.bfloat16",
+    "shape": [
+      4808,
+      5376
+    ],
+    "weight": "torch.int8",
+    "name": "blocks.0.attn.qkv_proj",
+    "method": "NPUInt8OnlineLinearMethod"
+  },
+  {
+    "rank": 4,
+    "fn": "NPUInt8LinearMethod.apply",
+    "input": "torch.bfloat16",
+    "shape": [
+      4808,
+      5376
+    ],
+    "weight": "torch.int8",
+    "name": "blocks.0.attn.qkv_proj",
+    "method": "NPUInt8OnlineLinearMethod"
+  },
+  {
+    "rank": 2,
+    "fn": "MiniMaxH3Attention.forward",
+    "input": "torch.bfloat16",
+    "shape": [
+      4808,
+      5376
+    ],
+    "weight": "torch.int8",
+    "name": "blocks.0.attn.qkv_proj",
+    "method": "NPUInt8OnlineLinearMethod"
+  },
+  {
+    "rank": 3,
+    "fn": "MiniMaxH3Attention.forward",
+    "input": "torch.bfloat16",
+    "shape": [
+      4808,
+      5376
+    ],
+    "weight": "torch.int8",
+    "name": "blocks.0.attn.qkv_proj",
+    "method": "NPUInt8OnlineLinearMethod"
+  },
+  {
+    "rank": 3,
+    "fn": "NPUInt8LinearMethod.apply",
+    "input": "torch.bfloat16",
+    "shape": [
+      4808,
+      5376
+    ],
+    "weight": "torch.int8",
+    "name": "blocks.0.attn.qkv_proj",
+    "method": "NPUInt8OnlineLinearMethod"
+  },
+  {
+    "rank": 2,
+    "fn": "NPUInt8LinearMethod.apply",
+    "input": "torch.bfloat16",
+    "shape": [
+      4808,
+      5376
+    ],
+    "weight": "torch.int8",
+    "name": "blocks.0.attn.qkv_proj",
+    "method": "NPUInt8OnlineLinearMethod"
+  },
+  {
+    "rank": 5,
+    "fn": "MiniMaxH3Attention.forward",
+    "input": "torch.bfloat16",
+    "shape": [
+      4808,
+      5376
+    ],
+    "weight": "torch.int8",
+    "name": "blocks.0.attn.qkv_proj",
+    "method": "NPUInt8OnlineLinearMethod"
+  },
+  {
+    "rank": 5,
+    "fn": "NPUInt8LinearMethod.apply",
+    "input": "torch.bfloat16",
+    "shape": [
+      4808,
+      5376
+    ],
+    "weight": "torch.int8",
+    "name": "blocks.0.attn.qkv_proj",
+    "method": "NPUInt8OnlineLinearMethod"
+  },
+  {
+    "rank": 0,
+    "fn": "AscendLaserAttention.forward_attn_bnsd",
+    "input": "torch.bfloat16",
+    "shape": [
+      1,
+      38464,
+      7,
+      128
+    ]
+  },
+  {
+    "rank": 0,
+    "fn": "indexed_gate_rms_norm_scale_shift_quant",
+    "input": "torch.bfloat16",
+    "shape": [
+      4808,
+      5376
+    ]
+  },
+  {
+    "rank": 1,
+    "fn": "AscendLaserAttention.forward_attn_bnsd",
+    "input": "torch.bfloat16",
+    "shape": [
+      1,
+      38464,
+      7,
+      128
+    ]
+  },
+  {
+    "rank": 7,
+    "fn": "AscendLaserAttention.forward_attn_bnsd",
+    "input": "torch.bfloat16",
+    "shape": [
+      1,
+      38464,
+      7,
+      128
+    ]
+  },
+  {
+    "rank": 6,
+    "fn": "AscendLaserAttention.forward_attn_bnsd",
+    "input": "torch.bfloat16",
+    "shape": [
+      1,
+      38464,
+      7,
+      128
+    ]
+  },
+  {
+    "rank": 7,
+    "fn": "indexed_gate_rms_norm_scale_shift_quant",
+    "input": "torch.bfloat16",
+    "shape": [
+      4808,
+      5376
+    ]
+  },
+  {
+    "rank": 1,
+    "fn": "indexed_gate_rms_norm_scale_shift_quant",
+    "input": "torch.bfloat16",
+    "shape": [
+      4808,
+      5376
+    ]
+  },
+  {
+    "rank": 4,
+    "fn": "AscendLaserAttention.forward_attn_bnsd",
+    "input": "torch.bfloat16",
+    "shape": [
+      1,
+      38464,
+      7,
+      128
+    ]
+  },
+  {
+    "rank": 6,
+    "fn": "indexed_gate_rms_norm_scale_shift_quant",
+    "input": "torch.bfloat16",
+    "shape": [
+      4808,
+      5376
+    ]
+  },
+  {
+    "rank": 4,
+    "fn": "indexed_gate_rms_norm_scale_shift_quant",
+    "input": "torch.bfloat16",
+    "shape": [
+      4808,
+      5376
+    ]
+  },
+  {
+    "rank": 2,
+    "fn": "AscendLaserAttention.forward_attn_bnsd",
+    "input": "torch.bfloat16",
+    "shape": [
+      1,
+      38464,
+      7,
+      128
+    ]
+  },
+  {
+    "rank": 3,
+    "fn": "AscendLaserAttention.forward_attn_bnsd",
+    "input": "torch.bfloat16",
+    "shape": [
+      1,
+      38464,
+      7,
+      128
+    ]
+  },
+  {
+    "rank": 5,
+    "fn": "AscendLaserAttention.forward_attn_bnsd",
+    "input": "torch.bfloat16",
+    "shape": [
+      1,
+      38464,
+      7,
+      128
+    ]
+  },
+  {
+    "rank": 2,
+    "fn": "indexed_gate_rms_norm_scale_shift_quant",
+    "input": "torch.bfloat16",
+    "shape": [
+      4808,
+      5376
+    ]
+  },
+  {
+    "rank": 3,
+    "fn": "indexed_gate_rms_norm_scale_shift_quant",
+    "input": "torch.bfloat16",
+    "shape": [
+      4808,
+      5376
+    ]
+  },
+  {
+    "rank": 5,
+    "fn": "indexed_gate_rms_norm_scale_shift_quant",
+    "input": "torch.bfloat16",
+    "shape": [
+      4808,
+      5376
+    ]
+  }
+]

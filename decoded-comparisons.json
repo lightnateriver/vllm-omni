@@ -1,0 +1,137 @@
+[
+  {
+    "files": [
+      "base-1.mp4",
+      "base-2.mp4"
+    ],
+    "psnr_db": "20.859784",
+    "exact_yuv_planes": false,
+    "exact_pcm": false
+  },
+  {
+    "files": [
+      "base-1.mp4",
+      "base-3.mp4"
+    ],
+    "psnr_db": "19.469273",
+    "exact_yuv_planes": false,
+    "exact_pcm": false
+  },
+  {
+    "files": [
+      "base-1.mp4",
+      "candidate-1.mp4"
+    ],
+    "psnr_db": "19.469273",
+    "exact_yuv_planes": false,
+    "exact_pcm": false
+  },
+  {
+    "files": [
+      "base-1.mp4",
+      "candidate-2.mp4"
+    ],
+    "psnr_db": "inf",
+    "exact_yuv_planes": true,
+    "exact_pcm": true
+  },
+  {
+    "files": [
+      "base-1.mp4",
+      "candidate-3.mp4"
+    ],
+    "psnr_db": "23.034811",
+    "exact_yuv_planes": false,
+    "exact_pcm": false
+  },
+  {
+    "files": [
+      "base-2.mp4",
+      "base-3.mp4"
+    ],
+    "psnr_db": "21.185260",
+    "exact_yuv_planes": false,
+    "exact_pcm": false
+  },
+  {
+    "files": [
+      "base-2.mp4",
+      "candidate-1.mp4"
+    ],
+    "psnr_db": "21.185260",
+    "exact_yuv_planes": false,
+    "exact_pcm": false
+  },
+  {
+    "files": [
+      "base-2.mp4",
+      "candidate-2.mp4"
+    ],
+    "psnr_db": "20.859784",
+    "exact_yuv_planes": false,
+    "exact_pcm": false
+  },
+  {
+    "files": [
+      "base-2.mp4",
+      "candidate-3.mp4"
+    ],
+    "psnr_db": "21.179779",
+    "exact_yuv_planes": false,
+    "exact_pcm": false
+  },
+  {
+    "files": [
+      "base-3.mp4",
+      "candidate-1.mp4"
+    ],
+    "psnr_db": "inf",
+    "exact_yuv_planes": true,
+    "exact_pcm": true
+  },
+  {
+    "files": [
+      "base-3.mp4",
+      "candidate-2.mp4"
+    ],
+    "psnr_db": "19.469273",
+    "exact_yuv_planes": false,
+    "exact_pcm": false
+  },
+  {
+    "files": [
+      "base-3.mp4",
+      "candidate-3.mp4"
+    ],
+    "psnr_db": "19.575434",
+    "exact_yuv_planes": false,
+    "exact_pcm": false
+  },
+  {
+    "files": [
+      "candidate-1.mp4",
+      "candidate-2.mp4"
+    ],
+    "psnr_db": "19.469273",
+    "exact_yuv_planes": false,
+    "exact_pcm": false
+  },
+  {
+    "files": [
+      "candidate-1.mp4",
+      "candidate-3.mp4"
+    ],
+    "psnr_db": "19.575434",
+    "exact_yuv_planes": false,
+    "exact_pcm": false
+  },
+  {
+    "files": [
+      "candidate-2.mp4",
+      "candidate-3.mp4"
+    ],
+    "psnr_db": "23.034811",
+    "exact_yuv_planes": false,
+    "exact_pcm": false
+  }
+]
